@@ -9,7 +9,9 @@ export default async (req: VercelRequest, res: VercelResponse) => {
     return
   }
 
-  const unifyDownloadUrl = `${process.env.NEXT_PUBLIC_BASE_URL}/file-storage/files/${fileId}/download`
+  const unifyDownloadUrl = `${
+    process.env.NEXT_PUBLIC_BASE_URL
+  }/file-storage/files/${encodeURIComponent(fileId as string)}/download`
 
   const raw = await fetch(unifyDownloadUrl, {
     headers: {
