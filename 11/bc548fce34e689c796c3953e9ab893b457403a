@@ -1,0 +1,41 @@
+.env.example
+  s_f2ad8582abd2a2::t_22a0ef97656c1e 1-3
+src/pages/api/download.ts
+  s_44a5818ee2aa4c::t_d22207b22b7255 12-14
+src/pages/api/vault/sessions.ts
+  s_854b805f82f1f0::t_6b17dc283d71f2 4,6-8,10-41,45-57,60-66,69-77
+src/utils/createVaultSession.ts
+  s_f2ad8582abd2a2::t_a9139535ec5433 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "11bc548fce34e689c796c3953e9ab893b457403a",
+  "prompts": {},
+  "sessions": {
+    "s_44a5818ee2aa4c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3c3e663a-3b7b-4d6f-9a2d-fef60d997b96",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    },
+    "s_854b805f82f1f0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "678b0056-7b0b-4a81-9370-8b36145ee151",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    },
+    "s_f2ad8582abd2a2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5a259b7e-31ce-4eaf-8c85-519c199b3db8",
+        "model": "unknown"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
