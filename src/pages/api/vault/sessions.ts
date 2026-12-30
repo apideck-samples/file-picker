@@ -46,10 +46,10 @@ export default async (req: VercelRequest, res: VercelResponse) => {
     res.status(405).json({ error: 'Method not allowed', message: 'Use POST' })
     return
   }
-  if (!process.env.API_KEY || !process.env.NEXT_PUBLIC_APP_ID) {
+  if (!process.env.APIDECK_API_KEY || !process.env.NEXT_PUBLIC_APP_ID) {
     res.status(500).json({
       error: 'Missing configuration',
-      message: 'Set API_KEY and NEXT_PUBLIC_APP_ID in your environment variables'
+      message: 'Set APIDECK_API_KEY and NEXT_PUBLIC_APP_ID in your environment variables'
     })
     return
   }
@@ -59,7 +59,7 @@ export default async (req: VercelRequest, res: VercelResponse) => {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
-      Authorization: `Bearer ${process.env.API_KEY}`,
+      Authorization: `Bearer ${process.env.APIDECK_API_KEY}`,
       'X-APIDECK-CONSUMER-ID': consumerId,
       'X-APIDECK-APP-ID': process.env.NEXT_PUBLIC_APP_ID
     },
